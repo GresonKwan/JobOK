@@ -1,5 +1,8 @@
 # Job OK 求职 Skill
 
+[![Skill](https://img.shields.io/badge/Codex%20Skill-job--ok-blue)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+
 Job OK 是一个面向中文求职者的本地 Codex Skill。
 
 一句话：**不替你编经历，不替你海投，只把你的真实经历变成可投递、可面试、可复盘的求职证据系统。**
@@ -31,7 +34,7 @@ Job OK 不是“自动投递神器”：
 ### 方式一：个人级安装
 
 ```bash
-git clone https://github.com/GresonKwan/job-ok.git ~/.codex/skills/job-ok
+git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 ```
 
 然后重启 Codex 或新开会话，输入：
@@ -141,6 +144,8 @@ python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requiremen
 用户可以粘贴 Boss 直聘、猎聘、领英、学校就业网等来源的 JD，也可以上传截图、导出表或浏览器可见页面。
 
 Job OK 只整理和分析用户授权提供的信息，不做后台批量抓取，不自动投递，不自动联系招聘方。
+
+更多边界见 [docs/safety-cn.md](docs/safety-cn.md)，常见问题见 [docs/faq-cn.md](docs/faq-cn.md)。
 
 ## License
 
