@@ -7,3 +7,4 @@
 - 提供 PDF/DOCX/TXT/Markdown 简历文本提取脚本。
 - 提供 JD 标准化和岗位匹配评分脚本。
 - 提供国内用户安装说明、使用指南、FAQ 和安全边界说明。
+- 优化公开 README 信息架构，补充 GitHub About 建议。

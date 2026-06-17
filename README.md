@@ -1,23 +1,61 @@
-# Job OK 求职 Skill
+# Job OK
 
-[![Skill](https://img.shields.io/badge/Codex%20Skill-job--ok-blue)](#)
+[![Codex Skill](https://img.shields.io/badge/Codex%20Skill-job--ok-blue)](#quick-start)
+[![For Chinese Job Seekers](https://img.shields.io/badge/中文求职者-优先-black)](#why-job-ok)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 
-Job OK 是一个面向中文求职者的本地 Codex Skill。
+面向中文求职者的证据驱动求职 Codex Skill：**不编经历，不自动海投，只把真实经历变成可投递、可面试、可复盘的求职证据系统。**
 
-一句话：**不替你编经历，不替你海投，只把你的真实经历变成可投递、可面试、可复盘的求职证据系统。**
+推荐 GitHub Description：
 
-适合学生、实习生、应届生和早期职场人，用 Codex 建立自己的求职工作流：
+```text
+Job OK: 面向中文求职者的证据驱动求职 Codex Skill，支持优势挖掘、岗位匹配、简历优化、面试训练和投递跟踪。
+```
 
-- 挖掘真实经历里的优势；
-- 把优势转成岗位信号；
-- 整理用户提供的真实 JD；
-- 生成岗位匹配表；
-- 给出可追溯的简历优化建议；
-- 训练自我介绍、项目回答和面试表达；
-- 跟踪投递结果并持续复盘。
+## Why Job OK
 
-## 它不做什么
+很多求职者的问题不是“完全没有能力”，而是：
+
+- 简历只会写“参与、协助、负责”，没有动作和结果；
+- 面试一追问项目细节就散；
+- JD 看了很多，但不知道自己该投什么；
+- 用 AI 改简历时，很容易从“表达优化”滑向“包装和编造”。
+
+Job OK 的思路是把求职拆成一个本地工作流：
+
+```text
+真实经历
+  ↓
+证据链
+  ↓
+岗位信号
+  ↓
+真实 JD 匹配
+  ↓
+简历版本
+  ↓
+面试故事库
+  ↓
+投递跟踪与复盘
+```
+
+它不是求职捷径，而是一套逼你把自己讲清楚的系统。
+
+## Features
+
+| 模块 | 产物 | 解决的问题 |
+|---|---|---|
+| Intake | `profile.yaml` | 先问清目标城市、岗位、约束和风险，不急着改简历 |
+| 经历资产库 | `experience-assets.md` | 把项目、实习、社团、自学、兼职整理成真实材料 |
+| 优势挖掘 | `strengths.md` | 每个优势必须走完 `证据 -> 行为 -> 能力 -> 岗位信号` |
+| 岗位假设 | `target-roles.csv` | 生成 3-5 个可验证的岗位方向，不做人格算命 |
+| JD 标准化 | `jobs.jsonl` | 整理用户提供的真实 JD、截图、链接和导出表 |
+| 岗位匹配 | `job-matches.csv` | 按证据、硬性条件、兴趣、现实约束和风险初筛岗位 |
+| 简历优化 | `resume-review.md` | 每条建议都回到真实经历，缺证据内容标记 `needs_proof` |
+| 面试训练 | `interview-story-bank.md` | 训练自我介绍、项目回答、追问和风险表达 |
+| 投递跟踪 | `application-tracker.csv` | 记录投递、回复、面试、拒信和复盘 |
+
+## What It Will Not Do
 
 Job OK 不是“自动投递神器”：
 
@@ -29,21 +67,24 @@ Job OK 不是“自动投递神器”：
 - 不绕过登录、验证码或平台限制；
 - 不替企业做候选人排名或招聘决策。
 
-## 快速安装
+## Quick Start
 
-### 方式一：个人级安装
+### 个人级安装
 
 ```bash
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 ```
 
-然后重启 Codex 或新开会话，输入：
+然后重启 Codex 或新开会话：
 
 ```text
 $job-ok
+我是应届生，目标是深圳的 AI 应用实习/产品运营实习。
+我会上传简历，并粘贴 3 个真实 JD。
+请先问我必要问题，再帮我建立求职案例目录。
 ```
 
-### 方式二：下载 ZIP 后安装
+### 下载 ZIP 后安装
 
 如果 GitHub clone 较慢，可以下载 ZIP，解压后把整个文件夹复制到：
 
@@ -51,7 +92,7 @@ $job-ok
 ~/.codex/skills/job-ok
 ```
 
-### 方式三：用安装脚本
+### 用安装脚本
 
 ```bash
 python3 scripts/install_local.py
@@ -65,19 +106,51 @@ python3 scripts/install_local.py --project
 
 更多说明见 [docs/install-cn.md](docs/install-cn.md)。
 
-## 30 秒开始
+## Usage Examples
 
-在 Codex 里输入：
+### 1. 挖掘优势
 
 ```text
 $job-ok
-我是应届生，目标是深圳的 AI 应用实习/产品运营实习。我会上传简历，并粘贴 3 个真实 JD。请先问我必要问题，再帮我建立求职案例目录。
+请围绕我的课程项目、实习、社团、兼职、自学和失败经历追问。
+每个优势都要写清楚：证据、行为、能力、岗位信号和缺失证据。
 ```
+
+### 2. 匹配岗位
+
+```text
+$job-ok
+这里有 5 个真实 JD，请整理成 jobs.jsonl，并输出 job-matches.csv。
+低于 60 分的岗位只放观察池，不建议投递。
+```
+
+### 3. 优化简历
+
+```text
+$job-ok
+基于这个目标 JD，帮我做 resume-review.md。
+不要编经历；缺少证据的内容标记 needs_proof。
+```
+
+### 4. 训练面试
+
+```text
+$job-ok
+我先发一段自我介绍。
+请检查结构、证据、岗位关联、废话和风险表达。
+一次只问我一个追问问题。
+```
+
+## Case Folder
 
 Job OK 默认会创建：
 
 ```text
 job-search-cases/<yyyy-mm-dd-user-slug>/
+├── brief.yaml
+├── raw/
+│   ├── resume/
+│   └── job-posts/
 ├── profile.yaml
 ├── experience-assets.md
 ├── strengths.md
@@ -85,34 +158,14 @@ job-search-cases/<yyyy-mm-dd-user-slug>/
 ├── jobs.jsonl
 ├── job-matches.csv
 ├── resume-review.md
+├── resume-versions/
 ├── interview-story-bank.md
 ├── interview-practice.md
-└── application-tracker.csv
+├── application-tracker.csv
+└── review-log.md
 ```
 
-## 工作流
-
-```text
-Intake
-  ↓
-真实经历资产库
-  ↓
-优势证据链
-  ↓
-岗位假设
-  ↓
-真实 JD 整理
-  ↓
-岗位匹配表
-  ↓
-简历优化
-  ↓
-面试表达训练
-  ↓
-投递跟踪与复盘
-```
-
-## 可选依赖
+## Optional Dependencies
 
 基础使用不需要安装依赖。只有解析 PDF/DOCX 简历时才需要：
 
@@ -126,7 +179,7 @@ python3 -m pip install -r requirements-optional.txt
 python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements-optional.txt
 ```
 
-## 目录结构
+## Repository Structure
 
 ```text
 .
@@ -139,13 +192,23 @@ python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requiremen
 └── docs/
 ```
 
-## 合规边界
+## Docs
+
+- [安装说明](docs/install-cn.md)
+- [使用指南](docs/usage-cn.md)
+- [安全边界](docs/safety-cn.md)
+- [FAQ](docs/faq-cn.md)
+- [GitHub About 建议](docs/github-about-cn.md)
+- [贡献说明](CONTRIBUTING.md)
+- [更新记录](CHANGELOG.md)
+
+## Safety
 
 用户可以粘贴 Boss 直聘、猎聘、领英、学校就业网等来源的 JD，也可以上传截图、导出表或浏览器可见页面。
 
 Job OK 只整理和分析用户授权提供的信息，不做后台批量抓取，不自动投递，不自动联系招聘方。
 
-更多边界见 [docs/safety-cn.md](docs/safety-cn.md)，常见问题见 [docs/faq-cn.md](docs/faq-cn.md)。
+任何投递、私信、简历提交或平台操作，都应由用户自己确认和执行。
 
 ## License
 
