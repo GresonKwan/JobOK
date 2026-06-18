@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install Job OK as a local Codex skill."""
+"""Install Job OK as a local skill for supported agents."""
 
 from __future__ import annotations
 
@@ -59,7 +59,7 @@ def main() -> int:
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(source, target, ignore=ignore_names)
     print(f"Installed Job OK to {target}")
-    print("Restart Codex or open a new session, then use: $job-ok")
+    print("Restart your agent or open a new session, then use: $job-ok")
     return 0
 
 

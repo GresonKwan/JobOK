@@ -1,16 +1,16 @@
 # 安装说明
 
-Job OK 是一个本地 Skill。最简单的方式是让 Codex 或支持 Skill 的 Agent 直接安装。
+Job OK 是一个本地 Skill。最简单的方式是让 Codex、Claude Code 或其他支持 Skill 的 Agent 直接安装。
 
 ## 推荐方式：让 Agent 安装
 
-在 Codex 或支持 Skill 的 Agent 里说：
+在 Codex、Claude Code 或其他支持 Skill 的 Agent 里说：
 
 ```text
 帮我安装这个 Skill：https://github.com/GresonKwan/JobOK
 ```
 
-安装完成后，重启 Codex 或新开会话：
+安装完成后，重启你的 Agent 或新开会话：
 
 ```text
 $job-ok
@@ -20,7 +20,9 @@ $job-ok
 
 ## 手动个人级安装
 
-推荐安装到 `~/.codex/skills/job-ok`，这样每个 Codex 工作区都可以使用。
+不同 Agent 的 Skill 目录可能不同。下面是常见示例。
+
+### Codex
 
 ```bash
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
@@ -32,6 +34,16 @@ git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 mv ~/.codex/skills/job-ok ~/.codex/skills/job-ok.backup
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 ```
+
+### Claude Code
+
+如果你使用 Claude Code，请按 Claude Code 当前版本的 Skill 目录安装。常见个人级路径类似：
+
+```bash
+git clone https://github.com/GresonKwan/JobOK.git ~/.claude/skills/job-ok
+```
+
+如果你的客户端使用不同目录，请以该客户端的 Skill 安装说明为准。
 
 ## 手动项目级安装
 
@@ -76,7 +88,7 @@ python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requiremen
 
 ## 验证
 
-重启 Codex 或新开会话后输入：
+重启你的 Agent 或新开会话后输入：
 
 ```text
 $job-ok

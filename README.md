@@ -1,10 +1,10 @@
 # Job OK
 
-[![Codex Skill](https://img.shields.io/badge/Codex%20Skill-job--ok-blue)](#quick-start)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-job--ok-blue)](#quick-start)
 [![For Chinese Job Seekers](https://img.shields.io/badge/中文求职者-优先-black)](#why-job-ok)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 
-面向中文求职者的证据驱动求职 Codex Skill：**不编经历，不自动海投，只把真实经历变成可投递、可面试、可复盘的求职证据系统。**
+面向中文求职者的证据驱动求职 Agent Skill：**不编经历，不自动海投，只把真实经历变成可投递、可面试、可复盘的求职证据系统。**
 
 ## Why Job OK
 
@@ -65,13 +65,13 @@ Job OK 不是“自动投递神器”：
 
 ### 1. 让 Agent 帮你安装
 
-在 Codex 或支持 Skill 的 Agent 里直接说：
+在 Codex、Claude Code 或其他支持 Skill 的 Agent 里直接说：
 
 ```text
 帮我安装这个 Skill：https://github.com/GresonKwan/JobOK
 ```
 
-Agent 会把仓库安装到本地 Skill 目录。安装完成后，重启 Codex 或新开会话：
+Agent 会把仓库安装到对应的本地 Skill 目录。安装完成后，重启你的 Agent 或新开会话：
 
 ```text
 $job-ok
@@ -82,19 +82,19 @@ $job-ok
 
 ### 2. 手动安装备用
 
-如果你的 Agent 不能自动安装，可以手动 clone：
+如果你的 Agent 不能自动安装，可以按所用工具的 Skill 目录手动 clone。Codex 示例：
 
 ```bash
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 ```
 
-也可以下载 ZIP，解压后把整个文件夹复制到：
+也可以下载 ZIP，解压后把整个文件夹复制到对应 Skill 目录。Codex 示例：
 
 ```text
 ~/.codex/skills/job-ok
 ```
 
-更多手动安装方式见 [docs/install-cn.md](docs/install-cn.md)。
+Claude Code、Codex 和项目级安装说明见 [docs/install-cn.md](docs/install-cn.md)。
 
 ### 3. 项目级安装备用
 

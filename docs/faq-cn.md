@@ -36,7 +36,7 @@ python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requiremen
 
 ## 为什么 Skill 名叫 `job-ok`，仓库叫 `JobOK`？
 
-Codex Skill 的触发名需要使用小写 hyphen-case，所以触发名是：
+多数支持 Skill 的 Agent 更适合使用小写 hyphen-case 作为触发名，所以触发名是：
 
 ```text
 $job-ok

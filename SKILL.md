@@ -1,7 +1,7 @@
 ---
 name: job-ok
 description: >-
-  Use when helping a Chinese job seeker, especially students, interns, or early-career users, prepare job applications in Codex without fabricating experience, auto-submitting applications, scraping hiring platforms, or promising offers.
+  Use when helping a Chinese job seeker, especially students, interns, or early-career users, prepare job applications with an agent without fabricating experience, auto-submitting applications, scraping hiring platforms, or promising offers.
 ---
 
 # Job OK

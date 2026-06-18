@@ -1,6 +1,6 @@
 # Interview Training
 
-V1 supports text or Codex voice-input transcripts. Do not require audio processing.
+V1 supports text or agent voice-input transcripts. Do not require audio processing.
 
 ## Self-Introduction Review
 

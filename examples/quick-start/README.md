@@ -2,7 +2,7 @@
 
 这个目录提供一个虚构样例，用于测试 Job OK 的基础流程。
 
-建议在 Codex 中输入：
+建议在 Codex、Claude Code 或其他支持 Skill 的 Agent 中输入：
 
 ```text
 $job-ok

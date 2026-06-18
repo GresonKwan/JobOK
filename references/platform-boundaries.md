@@ -6,7 +6,7 @@ Use job platforms as user-authorized information sources, not automation targets
 
 - User pastes JD text from Boss直聘、猎聘、领英、拉勾、智联、前程无忧、学校就业网, company career pages, or other sources.
 - User uploads screenshots, exports, copied tables, or manually saved pages.
-- User opens a page in a browser and asks Codex to analyze visible information.
+- User opens a page in a browser and asks the agent to analyze visible information.
 - User manually confirms each external application, message, or profile edit.
 
 ## Not Allowed In V1
