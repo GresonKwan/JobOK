@@ -1,8 +1,26 @@
 # 安装说明
 
-Job OK 是一个本地 Skill。推荐安装到 `~/.codex/skills/job-ok`，这样每个 Codex 工作区都可以使用。
+Job OK 是一个本地 Skill。最简单的方式是让 Codex 或支持 Skill 的 Agent 直接安装。
 
-## 个人级安装
+## 推荐方式：让 Agent 安装
+
+在 Codex 或支持 Skill 的 Agent 里说：
+
+```text
+帮我安装这个 Skill：https://github.com/GresonKwan/JobOK
+```
+
+安装完成后，重启 Codex 或新开会话：
+
+```text
+$job-ok
+```
+
+如果你的 Agent 不能自动安装，再使用下面的手动方式。
+
+## 手动个人级安装
+
+推荐安装到 `~/.codex/skills/job-ok`，这样每个 Codex 工作区都可以使用。
 
 ```bash
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
@@ -15,7 +33,7 @@ mv ~/.codex/skills/job-ok ~/.codex/skills/job-ok.backup
 git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
 ```
 
-## 项目级安装
+## 手动项目级安装
 
 进入你的项目目录：
 

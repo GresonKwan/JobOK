@@ -6,12 +6,6 @@
 
 面向中文求职者的证据驱动求职 Codex Skill：**不编经历，不自动海投，只把真实经历变成可投递、可面试、可复盘的求职证据系统。**
 
-推荐 GitHub Description：
-
-```text
-Job OK: 面向中文求职者的证据驱动求职 Codex Skill，支持优势挖掘、岗位匹配、简历优化、面试训练和投递跟踪。
-```
-
 ## Why Job OK
 
 很多求职者的问题不是“完全没有能力”，而是：
@@ -69,13 +63,15 @@ Job OK 不是“自动投递神器”：
 
 ## Quick Start
 
-### 个人级安装
+### 1. 让 Agent 帮你安装
 
-```bash
-git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
+在 Codex 或支持 Skill 的 Agent 里直接说：
+
+```text
+帮我安装这个 Skill：https://github.com/GresonKwan/JobOK
 ```
 
-然后重启 Codex 或新开会话：
+Agent 会把仓库安装到本地 Skill 目录。安装完成后，重启 Codex 或新开会话：
 
 ```text
 $job-ok
@@ -84,27 +80,29 @@ $job-ok
 请先问我必要问题，再帮我建立求职案例目录。
 ```
 
-### 下载 ZIP 后安装
+### 2. 手动安装备用
 
-如果 GitHub clone 较慢，可以下载 ZIP，解压后把整个文件夹复制到：
+如果你的 Agent 不能自动安装，可以手动 clone：
+
+```bash
+git clone https://github.com/GresonKwan/JobOK.git ~/.codex/skills/job-ok
+```
+
+也可以下载 ZIP，解压后把整个文件夹复制到：
 
 ```text
 ~/.codex/skills/job-ok
 ```
 
-### 用安装脚本
+更多手动安装方式见 [docs/install-cn.md](docs/install-cn.md)。
+
+### 3. 项目级安装备用
+
+如果你只想在当前项目启用：
 
 ```bash
-python3 scripts/install_local.py
+git clone https://github.com/GresonKwan/JobOK.git .agents/skills/job-ok
 ```
-
-安装到当前项目：
-
-```bash
-python3 scripts/install_local.py --project
-```
-
-更多说明见 [docs/install-cn.md](docs/install-cn.md)。
 
 ## Usage Examples
 
@@ -198,7 +196,6 @@ python3 -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requiremen
 - [使用指南](docs/usage-cn.md)
 - [安全边界](docs/safety-cn.md)
 - [FAQ](docs/faq-cn.md)
-- [GitHub About 建议](docs/github-about-cn.md)
 - [贡献说明](CONTRIBUTING.md)
 - [更新记录](CHANGELOG.md)
 
